@@ -756,46 +756,132 @@ footer .container {
 }
 
 @media (max-width: 768px) {
-  section { padding: 80px 0; }
-  .hero { padding: 92px 0 80px; }
-  .about { padding: 72px 0 56px; }
-  .cta-section { padding: 40px 0 64px; }
-  .what { padding-top: 36px; }
-  .section-heading { margin-bottom: 44px; }
-  .hero-meta { gap: 32px; margin-top: max(120px, calc(100vh - 480px)); padding-top: 32px; }
-  .hero-meta-value { font-size: 26px; }
-  .nav-logo img { height: 46px; }
+  section { padding: 72px 0; }
+  .hero { padding: 92px 0 72px; }
+  .about { padding: 64px 0 52px; }
+  .cta-section { padding: 40px 0 60px; }
+  .what { padding-top: 28px; }
+  .section-heading { margin-bottom: 40px; }
+
+  .hero h1 { font-size: clamp(30px, 7vw, 44px); letter-spacing: -1px; line-height: 1.12; }
+  .hero-lead { font-size: 17px; margin-bottom: 36px; }
+
+  .hero-meta {
+    gap: 32px;
+    margin-top: max(120px, calc(100vh - 480px));
+    padding-top: 32px;
+  }
+  .hero-meta-value { font-size: 24px; }
+  .hero-meta-value .unit { font-size: 15px; }
+
+  .nav-logo img { height: 44px; }
+  .nav-cta { padding: 10px 20px; font-size: 13px; }
+
   .problem-card {
-    padding: 32px 28px;
-    grid-template-columns: 56px 1fr;
+    padding: 30px 26px;
+    grid-template-columns: 52px 1fr;
     gap: 20px;
   }
-  .problem-num { font-size: 44px; }
-  .btn-shimmer { font-size: 15px; padding: 17px 32px; }
+  .problem-num { font-size: 42px; }
+  .problem-card h3 { font-size: 18px; }
+  .problem-card p { font-size: 14.5px; }
+
+  .btn-shimmer { font-size: 15px; padding: 17px 30px; gap: 10px; }
+
+  .step { padding: 0 0 88px 0; }
+  .step h3 { font-size: 22px; padding-top: 14px; }
+  .step p { font-size: 15px; }
+
+  .cta-section > .container > p { font-size: 16px; }
 }
 
 @media (max-width: 480px) {
-  .container { padding: 0 22px; }
-  .hero { padding: 80px 0 60px; }
-  section { padding: 64px 0; }
-  .about { padding: 56px 0 44px; }
-  .cta-section { padding: 32px 0 56px; }
-  .hero h1 { letter-spacing: -1px; }
-  .problem-card { padding: 28px 24px; grid-template-columns: 1fr; gap: 10px; }
-  .problem-num { font-size: 38px; }
-  footer .container { flex-direction: column; align-items: flex-start; gap: 16px; }
-  .footer-links { gap: 20px; flex-wrap: wrap; }
-  .nav-logo img { height: 42px; }
-  .nav-cta { padding: 9px 18px; font-size: 12.5px; }
-  .process-wrap { padding-left: 68px; }
-  .process-line { left: 25px; }
-  .step-circle {
-    left: -68px;
-    width: 52px;
-    height: 52px;
-    font-size: 22px;
+  .container { padding: 0 20px; }
+  .hero { padding: 84px 0 56px; }
+  section { padding: 56px 0; }
+  .about { padding: 48px 0 36px; }
+  .cta-section { padding: 28px 0 44px; }
+  .what { padding-top: 20px; }
+  .section-heading { margin-bottom: 32px; font-size: clamp(22px, 6.2vw, 30px); letter-spacing: -0.5px; }
+
+  .hero h1 {
+    font-size: clamp(26px, 7.8vw, 36px);
+    letter-spacing: -0.6px;
+    line-height: 1.15;
+    margin-bottom: 24px;
   }
-  .step h3 { font-size: 22px; padding-top: 10px; }
+  .hero-lead {
+    font-size: 15.5px;
+    line-height: 1.65;
+    margin-bottom: 30px;
+  }
+
+  .hero-meta {
+    gap: 20px;
+    margin-top: max(90px, calc(100vh - 440px));
+    padding-top: 26px;
+    justify-content: space-between;
+  }
+  .hero-meta-item { gap: 4px; }
+  .hero-meta-value { font-size: 20px; }
+  .hero-meta-value .unit { font-size: 13px; }
+  .hero-meta-label { font-size: 10px; letter-spacing: 1.1px; }
+
+  .problem-card {
+    padding: 24px 22px;
+    grid-template-columns: 40px 1fr;
+    gap: 16px;
+    align-items: center;
+  }
+  .problem-num { font-size: 32px; }
+  .problem-card h3 { font-size: 16.5px; line-height: 1.3; }
+  .problem-card p { font-size: 13.5px; line-height: 1.6; }
+
+  footer .container { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .footer-links { gap: 18px; flex-wrap: wrap; }
+  .footer-left { font-size: 10px; }
+
+  .nav-logo img { height: 40px; }
+  .nav-cta { padding: 8px 16px; font-size: 12.5px; gap: 6px; }
+
+  .process-wrap { padding-left: 58px; padding-top: 28px; }
+  .process-line { left: 21px; }
+  .step-circle {
+    left: -58px;
+    width: 44px;
+    height: 44px;
+    font-size: 18px;
+    border-width: 1.5px;
+  }
+  .step { padding: 0 0 72px 0; }
+  .step h3 { font-size: 19px; padding-top: 6px; margin-bottom: 8px; }
+  .step p { font-size: 14px; }
+
+  .about h2 { font-size: clamp(24px, 7vw, 32px); letter-spacing: -0.6px; line-height: 1.18; }
+
+  .cta-section h2 { font-size: clamp(26px, 7vw, 34px); letter-spacing: -0.6px; }
+  .cta-section > .container > p { font-size: 15px; margin-bottom: 32px; }
+  .cta-details { font-size: 10px; letter-spacing: 1.1px; margin-top: 40px; }
+
+  .btn-shimmer { font-size: 14px; padding: 15px 26px; }
+  .btn-shimmer::before { inset: -14px; filter: blur(10px); }
+  .btn-shimmer--mega { box-shadow:
+    0 0 0 1.5px rgba(224,182,100,0.65),
+    0 6px 18px rgba(0,0,0,0.3),
+    0 0 22px rgba(198,154,71,0.12);
+  }
+  .btn-shimmer--mega::before { inset: -22px; filter: blur(16px); }
+}
+
+@media (max-width: 360px) {
+  .nav-cta::after { content: none; }
+  .nav-cta { padding: 7px 12px; font-size: 11.5px; }
+  .nav-logo img { height: 36px; }
+  .hero h1 { font-size: clamp(24px, 8vw, 32px); }
+  .hero-meta { gap: 12px; }
+  .hero-meta-value { font-size: 18px; }
+  .hero-meta-value .unit { font-size: 12px; }
+  .problem-num { font-size: 28px; }
 }
 
 ::selection {
