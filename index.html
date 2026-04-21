@@ -35,7 +35,11 @@
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-html { scroll-behavior: smooth; }
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+  width: 100%;
+}
 
 body {
   font-family: var(--font-body);
@@ -45,6 +49,8 @@ body {
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
   overflow-x: hidden;
+  width: 100%;
+  position: relative;
 }
 
 body::before {
@@ -673,7 +679,7 @@ section {
   bottom: 0;
   left: 50%;
   transform: translateX(-50%);
-  width: 720px;
+  width: min(720px, 100%);
   height: 500px;
   background: radial-gradient(ellipse, var(--accent-glow) 0%, transparent 65%);
   pointer-events: none;
@@ -760,7 +766,8 @@ footer .container {
   .hero { padding: 92px 0 72px; }
   .about { padding: 64px 0 52px; }
   .cta-section { padding: 40px 0 60px; }
-  .what { padding-top: 28px; }
+  .what { padding-top: 96px; padding-bottom: 80px; }
+  .process { padding-top: 112px; padding-bottom: 96px; }
   .section-heading { margin-bottom: 40px; }
 
   .hero h1 { font-size: clamp(30px, 7vw, 44px); letter-spacing: -1px; line-height: 1.12; }
@@ -768,7 +775,7 @@ footer .container {
 
   .hero-meta {
     gap: 32px;
-    margin-top: max(120px, calc(100vh - 480px));
+    margin-top: 120px;
     padding-top: 32px;
   }
   .hero-meta-value { font-size: 24px; }
@@ -778,13 +785,13 @@ footer .container {
   .nav-cta { padding: 10px 20px; font-size: 13px; }
 
   .problem-card {
-    padding: 30px 26px;
-    grid-template-columns: 52px 1fr;
-    gap: 20px;
+    padding: 36px 28px;
+    grid-template-columns: 64px 1fr;
+    gap: 24px;
   }
-  .problem-num { font-size: 42px; }
-  .problem-card h3 { font-size: 18px; }
-  .problem-card p { font-size: 14.5px; }
+  .problem-num { font-size: 52px; }
+  .problem-card h3 { font-size: 20px; margin-bottom: 12px; }
+  .problem-card p { font-size: 15.5px; line-height: 1.65; }
 
   .btn-shimmer { font-size: 15px; padding: 17px 30px; gap: 10px; }
 
@@ -801,8 +808,9 @@ footer .container {
   section { padding: 56px 0; }
   .about { padding: 48px 0 36px; }
   .cta-section { padding: 28px 0 44px; }
-  .what { padding-top: 20px; }
-  .section-heading { margin-bottom: 32px; font-size: clamp(22px, 6.2vw, 30px); letter-spacing: -0.5px; }
+  .what { padding-top: 80px; padding-bottom: 72px; }
+  .process { padding-top: 96px; padding-bottom: 80px; }
+  .section-heading { margin-bottom: 32px; font-size: clamp(24px, 6.6vw, 32px); letter-spacing: -0.5px; }
 
   .hero h1 {
     font-size: clamp(26px, 7.8vw, 36px);
@@ -818,7 +826,7 @@ footer .container {
 
   .hero-meta {
     gap: 20px;
-    margin-top: max(90px, calc(100vh - 440px));
+    margin-top: 80px;
     padding-top: 26px;
     justify-content: space-between;
   }
@@ -828,18 +836,26 @@ footer .container {
   .hero-meta-label { font-size: 10px; letter-spacing: 1.1px; }
 
   .problem-card {
-    padding: 24px 22px;
-    grid-template-columns: 40px 1fr;
-    gap: 16px;
-    align-items: center;
+    padding: 36px 26px;
+    grid-template-columns: 1fr;
+    gap: 18px;
+    align-items: start;
+    text-align: left;
   }
-  .problem-num { font-size: 32px; }
-  .problem-card h3 { font-size: 16.5px; line-height: 1.3; }
-  .problem-card p { font-size: 13.5px; line-height: 1.6; }
+  .problem-num { font-size: 56px; line-height: 0.95; }
+  .problem-card h3 { font-size: 20px; margin-bottom: 12px; line-height: 1.25; }
+  .problem-card p { font-size: 15px; line-height: 1.7; }
 
-  footer .container { flex-direction: column; align-items: flex-start; gap: 14px; }
-  .footer-links { gap: 18px; flex-wrap: wrap; }
-  .footer-left { font-size: 10px; }
+  footer .container {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    flex-wrap: wrap;
+  }
+  .footer-left { order: 2; font-size: 10.5px; }
+  .footer-links { order: 1; gap: 18px; flex-wrap: wrap; }
+  .footer-links a { font-size: 12.5px; }
 
   .nav-logo img { height: 40px; }
   .nav-cta { padding: 8px 16px; font-size: 12.5px; gap: 6px; }
@@ -878,10 +894,14 @@ footer .container {
   .nav-cta { padding: 7px 12px; font-size: 11.5px; }
   .nav-logo img { height: 36px; }
   .hero h1 { font-size: clamp(24px, 8vw, 32px); }
-  .hero-meta { gap: 12px; }
+  .hero-meta { gap: 12px; margin-top: 60px; }
   .hero-meta-value { font-size: 18px; }
   .hero-meta-value .unit { font-size: 12px; }
-  .problem-num { font-size: 28px; }
+  .problem-card { padding: 32px 22px; }
+  .problem-num { font-size: 48px; }
+  .problem-card h3 { font-size: 19px; }
+  .footer-links a { font-size: 11.5px; }
+  .footer-left { font-size: 10px; }
 }
 
 ::selection {
