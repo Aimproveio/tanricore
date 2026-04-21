@@ -768,18 +768,31 @@ footer .container {
   .cta-section { padding: 40px 0 60px; }
   .what { padding-top: 96px; padding-bottom: 80px; }
   .process { padding-top: 112px; padding-bottom: 96px; }
+
+  .section-heading,
+  .what-content .section-heading,
+  .about h2,
+  .cta-section h2 {
+    font-size: clamp(28px, 4.4vw, 34px);
+    letter-spacing: -0.6px;
+    line-height: 1.18;
+  }
   .section-heading { margin-bottom: 40px; }
 
   .hero h1 { font-size: clamp(30px, 7vw, 44px); letter-spacing: -1px; line-height: 1.12; }
   .hero-lead { font-size: 17px; margin-bottom: 36px; }
 
   .hero-meta {
-    gap: 32px;
+    flex-wrap: nowrap;
+    gap: 16px;
     margin-top: 120px;
     padding-top: 32px;
+    justify-content: space-between;
   }
-  .hero-meta-value { font-size: 24px; }
-  .hero-meta-value .unit { font-size: 15px; }
+  .hero-meta-item { flex: 1 1 0; min-width: 0; }
+  .hero-meta-value { font-size: 22px; justify-content: center; }
+  .hero-meta-value .unit { font-size: 14px; }
+  .hero-meta-label { font-size: 10.5px; letter-spacing: 1px; }
 
   .nav-logo img { height: 44px; }
   .nav-cta { padding: 10px 20px; font-size: 13px; }
@@ -796,7 +809,7 @@ footer .container {
   .btn-shimmer { font-size: 15px; padding: 17px 30px; gap: 10px; }
 
   .step { padding: 0 0 88px 0; }
-  .step h3 { font-size: 22px; padding-top: 14px; }
+  .step h3 { font-size: 20px; padding-top: 14px; }
   .step p { font-size: 15px; }
 
   .cta-section > .container > p { font-size: 16px; }
@@ -810,7 +823,16 @@ footer .container {
   .cta-section { padding: 28px 0 44px; }
   .what { padding-top: 80px; padding-bottom: 72px; }
   .process { padding-top: 96px; padding-bottom: 80px; }
-  .section-heading { margin-bottom: 32px; font-size: clamp(24px, 6.6vw, 32px); letter-spacing: -0.5px; }
+
+  .section-heading,
+  .what-content .section-heading,
+  .about h2,
+  .cta-section h2 {
+    font-size: clamp(28px, 7vw, 32px);
+    letter-spacing: -0.5px;
+    line-height: 1.15;
+  }
+  .section-heading { margin-bottom: 32px; }
 
   .hero h1 {
     font-size: clamp(26px, 7.8vw, 36px);
@@ -825,15 +847,16 @@ footer .container {
   }
 
   .hero-meta {
-    gap: 20px;
+    flex-wrap: nowrap;
+    gap: 10px;
     margin-top: 80px;
     padding-top: 26px;
     justify-content: space-between;
   }
-  .hero-meta-item { gap: 4px; }
-  .hero-meta-value { font-size: 20px; }
-  .hero-meta-value .unit { font-size: 13px; }
-  .hero-meta-label { font-size: 10px; letter-spacing: 1.1px; }
+  .hero-meta-item { flex: 1 1 0; min-width: 0; gap: 4px; }
+  .hero-meta-value { font-size: 19px; justify-content: center; gap: 3px; }
+  .hero-meta-value .unit { font-size: 12px; }
+  .hero-meta-label { font-size: 9.5px; letter-spacing: 0.8px; }
 
   .problem-card {
     padding: 36px 26px;
@@ -870,12 +893,9 @@ footer .container {
     border-width: 1.5px;
   }
   .step { padding: 0 0 72px 0; }
-  .step h3 { font-size: 19px; padding-top: 6px; margin-bottom: 8px; }
+  .step h3 { font-size: 20px; padding-top: 6px; margin-bottom: 8px; }
   .step p { font-size: 14px; }
 
-  .about h2 { font-size: clamp(24px, 7vw, 32px); letter-spacing: -0.6px; line-height: 1.18; }
-
-  .cta-section h2 { font-size: clamp(26px, 7vw, 34px); letter-spacing: -0.6px; }
   .cta-section > .container > p { font-size: 15px; margin-bottom: 32px; }
   .cta-details { font-size: 10px; letter-spacing: 1.1px; margin-top: 40px; }
 
@@ -894,12 +914,13 @@ footer .container {
   .nav-cta { padding: 7px 12px; font-size: 11.5px; }
   .nav-logo img { height: 36px; }
   .hero h1 { font-size: clamp(24px, 8vw, 32px); }
-  .hero-meta { gap: 12px; margin-top: 60px; }
-  .hero-meta-value { font-size: 18px; }
-  .hero-meta-value .unit { font-size: 12px; }
+  .hero-meta { gap: 6px; margin-top: 60px; }
+  .hero-meta-value { font-size: 17px; gap: 2px; }
+  .hero-meta-value .unit { font-size: 11px; }
+  .hero-meta-label { font-size: 9px; letter-spacing: 0.6px; }
   .problem-card { padding: 32px 22px; }
   .problem-num { font-size: 48px; }
-  .problem-card h3 { font-size: 19px; }
+  .problem-card h3 { font-size: 20px; }
   .footer-links a { font-size: 11.5px; }
   .footer-left { font-size: 10px; }
 }
